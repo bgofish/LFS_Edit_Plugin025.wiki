@@ -1,4 +1,5 @@
 Welcome to the LFS_Edit_Plugin wiki!
+
 Updates:
 0.1.5 - add incrementing numeric Suffix if node name already exists
 <img width="405" height="145" alt="image" src="https://github.com/user-attachments/assets/faff2711-182c-4514-85ab-16cc5fa992b6" />
