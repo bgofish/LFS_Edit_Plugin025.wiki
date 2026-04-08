@@ -1,14 +1,17 @@
 ****Welcome to the LFS_Edit_Plugin wiki!****
 
 **# Updates:**
-> 0.1.7 FIXED Issues:
+> 0.1.8 FIXED Issues:
 * numeric inputs to allow a value greater than slider - Use the custom settings.json file for your project
 * live & uniform tick box are now active on startup
+* Tips update from the settings file.
+* Added a 'read'  settings.json file to change on the fly 
+
 > Known Issues:
-* Tips don't update from the settings file - but not a major problem.
+* Tips only show for the whole 'row' but not a major problem.
 > Planned Updates:
-* fix tooltips to be 'configurable' 
-* Add a 'read'  settings.json file to change on the fly 
+* ?
+
 
 ***
 
