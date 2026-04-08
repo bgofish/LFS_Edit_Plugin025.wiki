@@ -6,5 +6,6 @@ Updates:
 
 Known Issues:
 * numeric inputs not allowing a value greater than slider - looking at a custom settings.json file
+* live & uniform tick box are active on startup but not showing as such
 
 
