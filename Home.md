@@ -1,10 +1,22 @@
-Welcome to the LFS_Edit_Plugin wiki!
+****Welcome to the LFS_Edit_Plugin wiki!****
 
-Updates:
+**# Updates:**
+> 0.1.7 FIXED Issues:
+* numeric inputs to allow a value greater than slider - Use the custom settings.json file for your project
+* live & uniform tick box are now active on startup
+> Known Issues:
+* Tips don't update from the settings file - but not a major problem.
+> Planned Updates:
+* fix tooltips to be 'configurable' 
+* Add a 'read'  settings.json file to change on the fly 
+
+***
+
 0.1.5 - add incrementing numeric Suffix if node name already exists
+
 <img width="405" height="145" alt="image" src="https://github.com/user-attachments/assets/faff2711-182c-4514-85ab-16cc5fa992b6" />
 
-Known Issues:
+> Known Issues:
 * numeric inputs not allowing a value greater than slider - looking at a custom settings.json file
 * live & uniform tick box are active on startup but not showing as such
 
