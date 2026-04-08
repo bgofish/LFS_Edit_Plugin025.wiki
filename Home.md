@@ -6,14 +6,16 @@
 * live & uniform tick box are now active on startup
 * Tips update from the settings file.
 * Added a 'read'  settings.json file to change on the fly 
+* The value you enter into he boxes are also saved in the setting file - so can be reused on other nodes.
+<img width="1200" height="400" alt="SettingsJson" src="https://github.com/user-attachments/assets/01df550c-8c85-4b1f-96d1-be52e00d589b" />
 
 > Known Issues:
 * Tips only show for the whole 'row' but not a major problem.
 > Planned Updates:
 * ?
 
-
 ***
+
 
 0.1.5 - add incrementing numeric Suffix if node name already exists
 
