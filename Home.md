@@ -7,6 +7,10 @@
 > Known Issues:
 *** the scale has jumped to 0.01 on unload/reload plugin  - just press RESET button for now**
 
+> Planned Updates:
+* Allow Bake for Grouped nodes
+* Add Read Setting/Log Buttons
+
 > 0.1.8 FIXED Issues:
 * numeric inputs to allow a value greater than slider - Use the custom settings.json file for your project
 * live & uniform tick box are now active on startup
