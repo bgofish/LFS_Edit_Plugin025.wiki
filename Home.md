@@ -1,5 +1,16 @@
 ****Welcome to the LFS_Edit_Plugin wiki!****
 **# Updates:**
+
+> 0.2.2 FIXED Issues:
+* Allows Bake for Grouped nodes
+* Added Open Setting/Log Buttons
+
+<img width="400" height="165" alt="buttons" src="https://github.com/user-attachments/assets/238f594c-cc3a-4b99-844f-70fbdae33208" />
+
+
+> Known Issues:
+*** the scale may jump to 0.01 on unload/reload plugin  - just press RESET button for now**
+
 > 0.2.0 FIXED Issues:
 * Writes a Session_log.json to track the edits.  If you have _**notepad++**_  (or standard note pad if not) it can be opened from with LFS
 <img width="600" height="185" alt="LOG" src="https://github.com/user-attachments/assets/b5df1c45-d00a-45fc-94f3-f75e69346c6a" />
@@ -9,7 +20,7 @@
 
 > Planned Updates:
 * Allow Bake for Grouped nodes
-* Add Read Setting/Log Buttons
+* Add Open Settings/Log Buttons
 
 > 0.1.8 FIXED Issues:
 * numeric inputs to allow a value greater than slider - Use the custom settings.json file for your project
