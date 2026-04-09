@@ -5,7 +5,7 @@
 <img width="600" height="185" alt="LOG" src="https://github.com/user-attachments/assets/b5df1c45-d00a-45fc-94f3-f75e69346c6a" />
 
 > Known Issues:
-*** the scale has jumped to 0.01 on opening  - just press RESET button for now**
+*** the scale has jumped to 0.01 on unload/reload plugin  - just press RESET button for now**
 
 > 0.1.8 FIXED Issues:
 * numeric inputs to allow a value greater than slider - Use the custom settings.json file for your project
