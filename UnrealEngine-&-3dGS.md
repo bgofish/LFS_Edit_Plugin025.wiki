@@ -16,5 +16,5 @@
 
 (2) Needs a bit of 'tweaking' won't do it with out some tweaks & customization
 
-(2) Postshot  & UE plugin needs to be on the computer to run
+(3) Postshot  & UE plugin needs to be on the computer to run
 
