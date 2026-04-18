@@ -1,8 +1,5 @@
 Plugins
-## Enhanced EDIT****Welcome to the LFS_Edit_Plugin wiki!****
-**# Updates:**
-
-
+## Enhanced EDIT
 
 <img width="400" height="165" alt="buttons" src="https://github.com/user-attachments/assets/238f594c-cc3a-4b99-844f-70fbdae33208" />
 
