@@ -10,6 +10,11 @@ Plugins
 
 
 ## Version Changes
+
+> 0.2.2 FIXED Issues:
+* Allows Bake for Grouped nodes
+* Added Open Setting/Log Buttons
+
 > 0.2.0 FIXED Issues:
 * Writes a Session_log.json to track the edits.  If you have _**notepad++**_  (or standard note pad if not) it can be opened from with LFS
 <img width="600" height="185" alt="LOG" src="https://github.com/user-attachments/assets/b5df1c45-d00a-45fc-94f3-f75e69346c6a" />
