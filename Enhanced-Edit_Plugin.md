@@ -1,5 +1,3 @@
-# Enhanced EDIT
-
 
 <img width="274" height="712" alt="image" src="https://github.com/user-attachments/assets/b0c063f8-0b48-4b8c-ba96-3332f5a4a34a" />
 
