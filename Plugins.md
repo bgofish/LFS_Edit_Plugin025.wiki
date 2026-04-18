@@ -1,14 +1,17 @@
 Plugins
 ## Enhanced EDIT
 
-<img width="400" height="165" alt="buttons" src="https://github.com/user-attachments/assets/238f594c-cc3a-4b99-844f-70fbdae33208" />
+
+<img width="274" height="712" alt="image" src="https://github.com/user-attachments/assets/b0c063f8-0b48-4b8c-ba96-3332f5a4a34a" />
+
 
 
 > Known Issues:
-*** the scale may jump to 0.01 on unload/reload plugin  - just press RESET button for now**
+___**_the scale may jump to 0.01 on unload/reload plugin: workaround  is just press RESET button _**___
+<img width="528" height="226" alt="image" src="https://github.com/user-attachments/assets/edc24777-4c79-4077-8c0f-c5d73dbb9dd7" />
 
 
-
+***
 ### Version Changes
 
 > 0.2.2 FIXED Issues:
