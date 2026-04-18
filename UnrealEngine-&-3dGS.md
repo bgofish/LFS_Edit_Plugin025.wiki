@@ -11,7 +11,7 @@ Not Completed - if cell is empty it means  still to do
 | [**UnrealSplat**](https://github.com/JI20/unreal-splat) | JI20 | Free | | | | |
 | [**UEGS**](https://www.fab.com/listings/f1b149e9-7f55-4bad-87ff-29ae227942b5) | [YHK-UEPlugins](https://youtu.be/4xTEyz9bx5E) | pay | | | no | |
 | [**Xverse**](https://github.com) | Xverse | Free | | | ply | |
-| [Akiya](https://www.fab.com/listings/43088b82-e55a-4ea8-a453-f0774f10d5a2) |
+| [Akiya](https://www.fab.com/listings/43088b82-e55a-4ea8-a453-f0774f10d5a2) | [Akiya Research Institute](https://vrlab.akiya-souken.co.jp/en/products/threedgaussianplugin/) | pay |
 
 (1) Where source code is available then we can make edits to the code & recompile (VS2022 needed) - I have already added opacity & splat size to the sequencer 
 
