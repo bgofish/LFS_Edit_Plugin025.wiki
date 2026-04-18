@@ -9,7 +9,7 @@ ___**_the scale may jump to 0.01 on unload/reload plugin: workaround  is just pr
 
 
 ***
-### Version Changes
+## Version Changes
 
 > 0.2.2 FIXED Issues:
 * Allows Bake for Grouped nodes
