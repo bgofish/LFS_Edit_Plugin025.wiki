@@ -19,9 +19,10 @@ Not Completed - if cell is empty it means  still to do
 
 (3) Postshot  & UE plugin needs to be on the computer to run
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><div style="font-weight: 400; overflow-wrap: break-word; margin: 16px 0;">Here is the comparative table and a resources section with the relevant links, formatted for a <span style="font-weight: bold;">GitHub wiki</span>.</div><h2 style="font-size: 20px; font-weight: 600;" role="heading">Unreal Engine Gaussian Splatting Plugins Comparison</h2>
+DRAFT TABLE VIA AI   - USE WITH CAUTION
+
+
+
 Plugin Name | Source / Developer | Cost (€) | UE Version | Source Code | File Type | Packaging | Key Features
 -- | -- | -- | -- | -- | -- | -- | --
 NanoGS | TimChen1383 | Free | 5.3+ | YES | .ply | Yes | Nanite-style LOD clusters for massive datasets; high VRAM efficiency.
@@ -35,3 +36,22 @@ UEGS | YHK-UEPlugins | €19 - €45 | 5.3, 5.4 | no | .ply | Yes | Octree optim
 Xverse | Xverse | Free | 5.3+ | no | .ply | Yes | Scalable hybrid rendering; designed for large-scale environment management.
 Akiya | Akiya Research | Paid | 5.4+ | no | .ply | Limited | High-end research tools; advanced editing suites for complex GS data.
 
+🔗 Resources & Documentation
+Open Source & Marketplace Plugins
+[NanoGS (GitHub)](https://github.com/TimChen1383/NanoGaussianSplatting): High-performance Nanite-style rendering.
+Luma AI (Fab/Marketplace): official Luma AI integration for Unreal Engine.
+[MLSLabsRenderer (GitHub)](https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE): Specialized in 3DGS and 4D dynamic volumetric video.
+[SplatRenderer (GitHub)](https://github.com/DazaiStudio/SplatRenderer-UEPlugin): Focused on cinematic control and Sequencer integration.
+[UnrealSplat (GitHub)](https://github.com/JI20/unreal-splat): Niagara-powered rendering for up to 2 million splats.
+[UEGS (Public Beta GitHub)](https://github.com/YHK-UEPlugins-Public/018_UEGaussianSplatting_Public): Custom rendering component with octree optimization.
+[Xverse (GitHub)](https://github.com/xverse-engine/XScene-UEPlugin): Scalable rendering for large-scale environments. 
+GitHub
+GitHub
+ +6
+Professional Suites
+[Postshot (Jawset)](https://www.jawset.com/): Full software for local training and UE integration.
+[Volinga AI](https://web.volinga.ai/): Professional-grade suite for virtual production. 
+Volinga
+Volinga
+ +2
+Would you like help with a specific installation guide for any of these GitHub-h
