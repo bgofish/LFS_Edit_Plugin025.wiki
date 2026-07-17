@@ -35,7 +35,7 @@ UnrealSplat | JI20 | Free | 5.3+ | YES | .ply | Yes | Lightweight; uses standard
 UEGS | YHK-UEPlugins | €19 - €45 | 5.3, 5.4 | no | .ply | Yes | Octree optimization; no particle count limits; automatic collision generation.
 Xverse | Xverse | Free | 5.3+ | no | .ply | Yes | Scalable hybrid rendering; designed for large-scale environment management.
 Akiya | Akiya Research | Paid | 5.4+ | no | .ply | Limited | High-end research tools; advanced editing suites for complex GS data.
-
+LCC | [XGrids](https://developer.xgrids.com/) | Free/Pro | 5.1+ | no | .ply .SOG .SPZ .lcc | Limited | 
 🔗 Resources & Documentation
 Open Source & Marketplace Plugins
 [NanoGS (GitHub)](https://github.com/TimChen1383/NanoGaussianSplatting): High-performance Nanite-style rendering.
@@ -52,6 +52,3 @@ Professional Suites
 [Postshot (Jawset)](https://www.jawset.com/): Full software for local training and UE integration.
 [Volinga AI](https://web.volinga.ai/): Professional-grade suite for virtual production. 
 Volinga
-Volinga
- +2
-Would you like help with a specific installation guide for any of these GitHub-h
