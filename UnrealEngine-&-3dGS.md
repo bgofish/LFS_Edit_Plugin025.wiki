@@ -13,6 +13,7 @@ Not Completed - if cell is empty it means  still to do
 | [**Xverse**](https://github.com) | Xverse | Free | | | ply | |
 | [Akiya](https://www.fab.com/listings/43088b82-e55a-4ea8-a453-f0774f10d5a2) | [Akiya Research Institute](https://vrlab.akiya-souken.co.jp/en/products/threedgaussianplugin/) | pay |
 | [XGrids](https://developer.xgrids.com/) | LCC | Free/Pro | 5.1+ |  | .ply .SOG .SPZ .lcc | Yes | Cinematics: size/opacity
+| [YaGS](https://github.com/yandex/yags) | Yandex | Free | 5.5-5.7 |  | .ply .SOG |  | 
 
 (1) Where source code is available then we can make edits to the code & recompile (VS2022 needed) - I have already added opacity & splat size to the sequencer 
 
