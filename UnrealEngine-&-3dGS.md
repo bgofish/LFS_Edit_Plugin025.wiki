@@ -12,6 +12,7 @@ Not Completed - if cell is empty it means  still to do
 | [**UEGS**](https://www.fab.com/listings/f1b149e9-7f55-4bad-87ff-29ae227942b5) | [YHK-UEPlugins](https://youtu.be/4xTEyz9bx5E) | pay | | |  | |
 | [**Xverse**](https://github.com) | Xverse | Free | | | ply | |
 | [Akiya](https://www.fab.com/listings/43088b82-e55a-4ea8-a453-f0774f10d5a2) | [Akiya Research Institute](https://vrlab.akiya-souken.co.jp/en/products/threedgaussianplugin/) | pay |
+| [XGrids](https://developer.xgrids.com/) | LCC | Free/Pro | 5.1+ |  | .ply .SOG .SPZ .lcc | Yes | Cinematics: size/opacity
 
 (1) Where source code is available then we can make edits to the code & recompile (VS2022 needed) - I have already added opacity & splat size to the sequencer 
 
@@ -35,7 +36,8 @@ UnrealSplat | JI20 | Free | 5.3+ | YES | .ply | Yes | Lightweight; uses standard
 UEGS | YHK-UEPlugins | €19 - €45 | 5.3, 5.4 | no | .ply | Yes | Octree optimization; no particle count limits; automatic collision generation.
 Xverse | Xverse | Free | 5.3+ | no | .ply | Yes | Scalable hybrid rendering; designed for large-scale environment management.
 Akiya | Akiya Research | Paid | 5.4+ | no | .ply | Limited | High-end research tools; advanced editing suites for complex GS data.
-LCC | [XGrids](https://developer.xgrids.com/) | Free/Pro | 5.1+ | no | .ply .SOG .SPZ .lcc | Limited | 
+LCC | [XGrids](https://developer.xgrids.com/) | Free/Pro | 5.1+ | no | .ply .SOG .SPZ .lcc | Yes | Cinematics: size/opacity
+
 🔗 Resources & Documentation
 Open Source & Marketplace Plugins
 [NanoGS (GitHub)](https://github.com/TimChen1383/NanoGaussianSplatting): High-performance Nanite-style rendering.
